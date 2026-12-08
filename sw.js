@@ -1,7 +1,7 @@
 // Offline support: cache the app files on first visit, then serve them without a network.
 // Change VERSION whenever you update index.html or forest.json so phones get the new files.
-const VERSION = "vlc-locator-v1";
-const FILES = ["./", "./index.html", "./forest.json", "./manifest.webmanifest",
+const VERSION = "vlc-locator-v2";
+const FILES = ["./", "./index.html", "./full.html", "./forest.json", "./manifest.webmanifest",
   "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png", "./icons/apple-touch-icon.png"];
 
 self.addEventListener("install", e => {
